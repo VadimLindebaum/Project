@@ -1,10 +1,9 @@
-# SHEMMEE | Front-end Developer Portfolio
+# Front-end Developer Portfolio
 
-![Portfolio launch](https://github.com/user-attachments/assets/d8ff5b21-580e-4000-8173-5d416af8a369)
 
 ## 🚀 Project Overview
 
-I'm Shemmee, a front-end developer with a passion for building engaging, scalable, and unique web experiences. This portfolio showcases my skills and projects, built with the powerful Next.js framework. It's designed for optimal performance, accessibility, and visual appeal across all devices.
+I'm developer with a passion for building engaging, scalable, and unique web experiences. This portfolio showcases my skills and projects, built with the powerful Next.js framework. It's designed for optimal performance, accessibility, and visual appeal across all devices.
 
 ### 🌟 Key Features
 
@@ -24,9 +23,7 @@ I'm Shemmee, a front-end developer with a passion for building engaging, scalabl
 
 ### 📊 Lighthouse Score
 
-Built with a focus on performance, accessibility, best practices, and SEO, achieving an excellent Lighthouse score:
-
-![lighthouse_score](https://github.com/user-attachments/assets/56084429-1a4d-4fd5-83be-a9ef06fa9763)
+Built with a focus on performance, accessibility, best practices, and SEO, achieving an excellent Lighthouse 
 
 ## 🔧 Getting Started
 
